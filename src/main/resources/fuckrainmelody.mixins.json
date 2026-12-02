@@ -1,0 +1,53 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "wakaba.hiiro.fuckrainmelody.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "refmap": "fuckrainmelody.refmap.json",
+  "mixins": [
+    "ServerLevelTimeMixin",
+    "ServerChunkTimeMixin",
+    "ServerPlayerTimeMixin",
+    "ServerPlayerCarryMixin",
+    "ServerPacketTimeMixin",
+    "PlayerListTimeMixin",
+    "LevelTimeMixin",
+    "EntityTimeMixin",
+    "ItemEntityLandingMixin",
+    "BorderTimeMixin",
+    "ItemStackNameMixin"
+  ],
+  "client": [
+    "ItemInHandRendererMixin",
+    "PlayerRendererCarryMixin",
+    "ItemInHandLayerCarryMixin",
+    "GameRendererTrailMixin",
+    "HumanoidModelMixin",
+    "ClientLevelTimeMixin",
+    "MinecraftTimeMixin",
+    "GameRendererTimeMixin",
+    "LevelRendererTimeMixin",
+    "LevelRendererStableSkyMixin",
+    "GameRendererViewMixin",
+    "ParticleTimeMixin",
+    "LightTextureTimeMixin",
+    "SpriteTimeMixin",
+    "ClientPacketTimeMixin",
+    "GameRendererVisualMixin",
+    "ItemRendererVisualMixin",
+    "ItemEntityEndOfTimeMixin",
+    "ClientPickupMixin",
+    "PlayerFirstPersonArmMixin",
+    "FontStringRenderOutputVisualMixin",
+    "GuiGraphicsTooltipMixin",
+    "SpriteContentsVisualMixin",
+    "GuiSelectedItemNameVisualMixin",
+    "AnvilNameVisualMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  },
+  "overwrites": {
+    "requireAnnotations": true
+  }
+}

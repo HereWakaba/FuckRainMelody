@@ -1,0 +1,15 @@
+{
+  "vertex": "fuckrainmelody:eot_space",
+  "fragment": "fuckrainmelody:eot_lightning",
+  "blend": {"func": "add", "srcrgb": "srcalpha", "dstrgb": "1-srcalpha", "srcalpha": "1", "dstalpha": "1-srcalpha"},
+  "attributes": ["Position", "UV0", "Color"],
+  "samplers": [],
+  "uniforms": [
+    {"name": "ViewMat", "type": "matrix4x4", "count": 16, "values": [1.0, 0.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 0.0, 1.0]},
+    {"name": "Projection", "type": "matrix4x4", "count": 16, "values": [1.0, 0.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 0.0, 0.0, 1.0]},
+    {"name": "Time", "type": "float", "count": 1, "values": [0.0]},
+    {"name": "Seed", "type": "float", "count": 1, "values": [0.0]},
+    {"name": "Age", "type": "float", "count": 1, "values": [0.0]},
+    {"name": "Opacity", "type": "float", "count": 1, "values": [1.0]}
+  ]
+}
